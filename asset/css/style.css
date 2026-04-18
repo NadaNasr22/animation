@@ -1,0 +1,165 @@
+.all {
+    display: flex;
+    justify-content: space-between;
+    margin: 35px;
+}
+
+.one,
+.two,
+.thir,
+.four,
+.five,
+.six {
+    width: 50px;
+    height: 50px;
+    background-color: brown;
+}
+
+.box1,
+.box2 {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+.one,
+.thir,
+.five {
+    position: absolute;
+    left: 0;
+}
+
+.two,
+.four,
+.six {
+    position: absolute;
+    right: 0;
+}
+
+.one {
+    animation-name: oneleft;
+    animation-delay: 1s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 0;
+    left: 0;
+}
+
+@keyframes oneleft {
+    0% {
+        left: 0;
+        top: 0;
+    }
+    100% {
+        left: 1000px;
+        top: 0;
+        animation-fill-mode: both;
+    }
+}
+
+.two {
+    animation-name: tworight;
+    animation-delay: 3s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 0;
+    right: 0;
+}
+
+@keyframes tworight {
+    0% {
+        right: 0;
+        top: 0;
+        animation-fill-mode: both;
+    }
+    100% {
+        top: 80px;
+        right: 1000px;
+    }
+}
+
+.thir {
+    animation-name: thirleft;
+    animation-delay: 6s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 70px;
+    left: 0;
+}
+
+@keyframes thirleft {
+    0% {
+        left: 0;
+        top: 80px;
+    }
+    100% {
+        left: 1000px;
+        top: 160px;
+    }
+}
+
+.four {
+    animation-name: fourright;
+    animation-delay: 9s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 70px;
+    right: 0;
+}
+
+@keyframes fourright {
+    0% {
+        right: 0;
+        top: 160px;
+    }
+    100% {
+        right: 1000px;
+        top: 240px;
+    }
+}
+
+.five {
+    animation-name: fiveleft;
+    animation-delay: 12s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 140px;
+    left: 0;
+}
+
+@keyframes fiveleft {
+    0% {
+        left: 0;
+        top: 240px;
+    }
+    100% {
+        left: 1000px;
+        top: 320px;
+    }
+}
+
+.six {
+    animation-name: sixright;
+    animation-delay: 14s;
+    animation-duration: 2s;
+    animation-fill-mode: forwards;
+    animation-timing-function: linear;
+    top: 140px;
+    right: 0;
+}
+
+@keyframes sixright {
+    0% {
+        right: 0;
+        top: 320px;
+    }
+    100% {
+        right: 1000px;
+        top: 400px;
+    }
+}
